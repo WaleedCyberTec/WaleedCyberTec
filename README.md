@@ -1,32 +1,43 @@
-# <a href="https://www.linkedin.com/in/waleed-alharbi-38108a123/">Waleed Alharbi</a>'s IT and Cybersecurity Project 🔐
+# Waleed Alharbi
 
-I enjoy tackling complex security challenges through hands-on projects. My work spans vulnerability management, threat detection, and security operations, allowing me to continuously develop practical skills and contribute to stronger, more resilient security environments.
+**Cybersecurity | Solutions Engineering | Cloud Security**
 
+Toronto, Canada · [LinkedIn](https://www.linkedin.com/in/waleed-alharbi-38108a123/) · [Portfolio website source](https://github.com/WaleedCyberTec/WaleedCyberTec/tree/main/docs)
 
-## ⚠️ Vulnerability Management Projects
+I combine cybersecurity engineering, cloud infrastructure and client-facing technical experience to help organizations understand security risks, evaluate solutions and improve operational resilience. My portfolio focuses on practical demonstrations, measurable validation and clear technical communication.
 
-- **[Vulnerability Management Implementation](https://github.com/WaleedCyberTec/Vulnerability-Management-implementation/tree/main)**
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/WaleedCyberTec/ProgrammaticVulnerabilityRemediations-PowerShell-BASH-Shell-Commands-/tree/main)**
+## Featured security case studies
 
-## 🚨 Threat Hunting and Security Operations
+| Project | Technical approach | Demonstrated or documented outcome |
+|---|---|---|
+| [Azure Cloud SOC & Honeynet](https://github.com/WaleedCyberTec/Cloud-SOC) | Microsoft Sentinel, Azure networking, Log Analytics | 73 to 0 recorded incidents across two 24-hour lab windows |
+| [Vulnerability Management Program](https://github.com/WaleedCyberTec/Vulnerability-Management-implementation) | Tenable, Azure VMs, governance, remediation | 26 to 5 identified vulnerabilities; 81% reduction |
+| [SOAR & EDR Automation](https://github.com/WaleedCyberTec/SOAR-EDR) | Tines, LimaCharlie, Slack, human approval | Documented alert-to-containment decision workflow |
+| [Threat Hunting with KQL](https://github.com/WaleedCyberTec/threat-hunting-scenario-tor) | Microsoft Defender for Endpoint, KQL | Documented file, process and network investigation |
+| [Security Remediation Automation](https://github.com/WaleedCyberTec/programmatic-vulnerability-remediations) | PowerShell, Windows hardening | Repeatable remediation and verification guidance |
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/WaleedCyberTec/threat-hunting-scenario-tor)**
+The numerical results are reported lab observations, not production guarantees. Cyber Range exercises are identified and credited in their respective repositories.
 
-<hr/>
+## Technical expertise
 
-## 🤳 Connect With Me
+- **Cloud security:** Azure, Private Link, network security groups, Defender for Cloud
+- **Security operations:** Microsoft Sentinel, Log Analytics, KQL, Splunk
+- **Endpoint and automation:** Microsoft Defender for Endpoint, LimaCharlie, Tines, PowerShell, Python, Bash
+- **Vulnerability management:** Tenable, Nessus, risk prioritization, remediation validation
+- **Governance:** NIST, ISO 27001, CIS Benchmarks, HIPAA
+- **Customer-facing solutions:** discovery, technical demonstrations, architecture discussions and validation planning
 
-[<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="___________ | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+## Education & credentials
 
-[twitter]: https://twitter.com/Eng_System
-[youtube]: https://www.youtube.com/c/___________
-[instagram]: https://www.instagram.com/___________
-[linkedin]: https://linkedin.com/in/waleed-alharbi-38108a123/
+- MSc, Computer Science — Cybersecurity and Networking, Tennessee State University
+- BSc, Computer Science, Tennessee State University
+- CompTIA Security+
 
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+## Current learning & interests
+
+AI security · Zero Trust · SASE/SSE · Enterprise browser security · Data security posture management · Cloud security
+
+## Portfolio navigation
+
+[Remediation communication example](https://github.com/WaleedCyberTec/Remediation-Email) · [LinkedIn](https://www.linkedin.com/in/waleed-alharbi-38108a123/) · [GitHub repositories](https://github.com/WaleedCyberTec?tab=repositories)
+
