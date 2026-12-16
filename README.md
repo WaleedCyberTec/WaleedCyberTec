@@ -2,7 +2,7 @@
 
 **Cybersecurity | Solutions Engineering | Cloud Security**
 
-Toronto, Canada · [LinkedIn](https://www.linkedin.com/in/waleed-alharbi-38108a123/) · [Portfolio website source](https://github.com/WaleedCyberTec/WaleedCyberTec/tree/main/docs)
+Toronto, Canada · [LinkedIn](https://www.linkedin.com/in/waleed-alharbi-cybertech/) · [Portfolio website source](https://github.com/WaleedCyberTec/WaleedCyberTec/tree/main/docs)
 
 I combine cybersecurity engineering, cloud infrastructure and client-facing technical experience to help organizations understand security risks, evaluate solutions and improve operational resilience. My portfolio focuses on practical demonstrations, measurable validation and clear technical communication.
 
@@ -39,5 +39,5 @@ AI security · Zero Trust · SASE/SSE · Enterprise browser security · Data sec
 
 ## Portfolio navigation
 
-[Remediation communication example](https://github.com/WaleedCyberTec/Remediation-Email) · [LinkedIn](https://www.linkedin.com/in/waleed-alharbi-38108a123/) · [GitHub repositories](https://github.com/WaleedCyberTec?tab=repositories)
+[Remediation communication example](https://github.com/WaleedCyberTec/Remediation-Email) · [LinkedIn](https://www.linkedin.com/in/waleed-alharbi-cybertech/) · [GitHub repositories](https://github.com/WaleedCyberTec?tab=repositories)
 
